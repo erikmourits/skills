@@ -66,6 +66,10 @@ pwsh -NoProfile -File log-daily-work/log-work.ps1 -Graph D:\Notes\Logseq -Produc
 
 Both scripts take `-DryRun` to show the result without writing. See the comment block at the top of each script for all parameters.
 
+## License
+
+[MIT](LICENSE)
+
 ## Credits
 
-The `logseq` skill is based on [logseq-skills](https://github.com/Weilong-Qin/logseq-skills) (`logseq-file-graph-knowledge`, `logseq-outline`) by vlooong, MIT License.
+The `logseq` skill is based on [logseq-skills](https://github.com/Weilong-Qin/logseq-skills) (`logseq-file-graph-knowledge`, `logseq-outline`) by vlooong, MIT License. Its notice is in [LICENSE](LICENSE).
